@@ -3,6 +3,7 @@ import { escapeHtml } from './helpers.js';
 import { Store } from './store.js';
 import { applyTheme } from './views/settings.js';
 import { renderBriefing } from './views/briefing.js';
+import { renderTopPicks } from './views/toppicks.js';
 import { renderSectionView } from './views/section.js';
 import { renderCompetitors } from './views/competitors.js';
 import { renderOpportunity } from './views/opportunity.js';
@@ -13,19 +14,22 @@ import { renderSettings } from './views/settings.js';
 import { renderArchive } from './views/archive.js';
 
 const SIDEBAR = {
-  overview: [{ key: 'briefing', label: 'Daily Briefing' }],
+  overview: [
+    { key: 'briefing', label: 'Daily Briefing' },
+    { key: 'top-picks', label: 'Top Picks Today' }
+  ],
   industries: [
-    { key: 'it-services', label: 'IT Services & Technology', color: '--c-blue-400' },
-    { key: 'ai', label: 'Artificial Intelligence', color: '--c-purple-600' },
-    { key: 'healthcare', label: 'Healthcare', color: '--c-turquoise-400' },
-    { key: 'life-sciences', label: 'Life Sciences', color: '--c-sky-400' },
-    { key: 'healthtech-medtech', label: 'HealthTech & MedTech', color: '--c-orange-600' }
+    { key: 'it-services', label: 'IT Services & Technology', color: '--accent-itservices' },
+    { key: 'ai', label: 'AI', color: '--accent-ai' },
+    { key: 'healthcare', label: 'Healthcare', color: '--accent-healthcare' },
+    { key: 'life-sciences', label: 'Life Sciences', color: '--accent-lifesciences' },
+    { key: 'regulatory', label: 'Regulatory Compliance', color: '--accent-regulatory' },
+    { key: 'official-news', label: 'Official News', color: '--accent-official' }
   ],
   bd: [
     { key: 'competitors', label: 'Competitor Intelligence' },
     { key: 'opportunity', label: 'Opportunity Radar' },
     { key: 'research', label: 'Research Library' },
-    { key: 'regulatory', label: 'Regulatory Calendar', color: '--c-yellow-600' },
     { key: 'archive', label: 'Historical Archive' }
   ],
   utility: [
@@ -35,7 +39,7 @@ const SIDEBAR = {
   ]
 };
 
-const SECTION_KEYS = new Set(['it-services', 'ai', 'healthcare', 'life-sciences', 'healthtech-medtech', 'regulatory']);
+const SECTION_KEYS = new Set(['it-services', 'ai', 'healthcare', 'life-sciences', 'regulatory', 'official-news']);
 
 let appData = { index: null, day: null, sourcesCfg: null };
 const viewState = {}; // per-route scratch state (filters, active tab, etc.) kept across re-renders within a session
@@ -120,6 +124,7 @@ async function router() {
   const ctx = { day: appData.day, date: appData.day.date, sourcesCfg: appData.sourcesCfg };
 
   if (route === 'briefing') return renderBriefing(content, ctx);
+  if (route === 'top-picks') return renderTopPicks(content, ctx);
   if (route === 'section' && SECTION_KEYS.has(arg)) {
     viewState[`section-${arg}`] = viewState[`section-${arg}`] || {};
     return renderSectionView(content, { ...ctx, sectionKey: arg, state: viewState[`section-${arg}`] });

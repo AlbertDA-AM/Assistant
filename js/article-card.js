@@ -3,27 +3,48 @@ import { Store } from './store.js';
 import { analyzeArticle } from './ai.js';
 
 const SECTION_COLOR_VARS = {
-  'it-services': '--c-blue-400',
-  ai: '--c-purple-600',
-  healthcare: '--c-turquoise-400',
-  'life-sciences': '--c-sky-400',
-  'healthtech-medtech': '--c-orange-600',
-  regulatory: '--c-yellow-600',
-  opportunity: '--c-turquoise-800',
-  research: '--c-blue-600',
-  competitor: '--c-gray-600'
+  'it-services': '--accent-itservices',
+  ai: '--accent-ai',
+  healthcare: '--accent-healthcare',
+  'life-sciences': '--accent-lifesciences',
+  regulatory: '--accent-regulatory',
+  'official-news': '--accent-official',
+  opportunity: '--accent-opportunity',
+  research: '--accent-research',
+  competitor: '--accent-competitor'
 };
 
 function aiBlockHtml(ai) {
   if (!ai) return '';
   return `
     <div class="article-ai-block">
-      <div><strong>Why it matters:</strong> ${escapeHtml(ai.whyItMatters || '')}</div>
-      <div style="margin-top:4px;"><strong>Commercial hypothesis:</strong> ${escapeHtml(ai.commercialHypothesis || '')}</div>
-      ${ai.opportunityScore ? `<div style="margin-top:4px;"><strong>Hypothesis opportunity score:</strong> ${ai.opportunityScore.total}/100 (confidence: ${escapeHtml(ai.confidence || 'n/a')})</div>` : ''}
-      ${ai.decisionMakerTitles?.length ? `<div style="margin-top:4px;"><strong>Likely decision-makers:</strong> ${ai.decisionMakerTitles.map(escapeHtml).join(', ')}</div>` : ''}
-      ${ai.discoveryQuestions?.length ? `<div style="margin-top:4px;"><strong>Discovery questions:</strong><ul style="margin:2px 0 0 18px;">${ai.discoveryQuestions.map((q) => `<li>${escapeHtml(q)}</li>`).join('')}</ul></div>` : ''}
-      <div style="margin-top:4px;font-size:10.5px;color:var(--text-secondary);">AI-generated interpretation — a hypothesis, not confirmed fact. Generated client-side with your own API key.</div>
+      ${ai.executiveSummary ? `<p class="ai-block-summary">${escapeHtml(ai.executiveSummary)}</p>` : ''}
+      ${ai.whyItMatters ? `<p><span class="ai-label">Why it matters</span>${escapeHtml(ai.whyItMatters)}</p>` : ''}
+      ${ai.commercialHypothesis ? `<p><span class="ai-label">Commercial hypothesis</span>${escapeHtml(ai.commercialHypothesis)}</p>` : ''}
+      ${
+        ai.opportunityScore
+          ? `<div class="opp-breakdown" style="border-top:none;margin-top:8px;padding-top:0;">
+              <span><strong>${ai.opportunityScore.total}/100</strong> opportunity score (confidence: ${escapeHtml(ai.confidence || 'n/a')})</span>
+              <span>Capability fit ${ai.opportunityScore.capabilityFit}/25</span>
+              <span>Signal strength ${ai.opportunityScore.signalStrength}/25</span>
+              <span>Commercial potential ${ai.opportunityScore.commercialPotential}/20</span>
+              <span>Urgency ${ai.opportunityScore.urgency}/15</span>
+              <span>Buyer accessibility ${ai.opportunityScore.buyerAccessibility}/15</span>
+            </div>`
+          : ''
+      }
+      ${ai.decisionMakerTitles?.length ? `<div class="ai-pill-row"><span class="ai-label" style="display:block;width:100%;">Likely decision-makers</span>${ai.decisionMakerTitles.map((t) => `<span class="pill">${escapeHtml(t)}</span>`).join('')}</div>` : ''}
+      ${
+        ai.actionItems?.length
+          ? `<div class="ai-action-items"><span class="ai-label">Action items</span><ul>${ai.actionItems.map((q) => `<li>${escapeHtml(q)}</li>`).join('')}</ul></div>`
+          : ''
+      }
+      ${
+        ai.discoveryQuestions?.length
+          ? `<div style="margin-top:6px;"><span class="ai-label">Discovery questions</span><ol style="margin:2px 0 0 18px;padding:0;">${ai.discoveryQuestions.map((q) => `<li>${escapeHtml(q)}</li>`).join('')}</ol></div>`
+          : ''
+      }
+      <div class="ai-disclaimer">✨ AI-generated interpretation — a hypothesis, not confirmed fact. Generated client-side with your own API key.</div>
     </div>`;
 }
 
@@ -33,7 +54,7 @@ export function renderArticleCard(article, { index = null, showNoteBox = false }
   const bookmarked = Store.isBookmarked(article.id);
   const notes = Store.getNotes();
   const note = notes[article.id] || '';
-  const colorVar = SECTION_COLOR_VARS[article.section] || '--c-blue-400';
+  const colorVar = SECTION_COLOR_VARS[article.section] || '--accent-itservices';
   const evidenceLabel = EVIDENCE_LABELS[article.evidenceType] || article.evidenceType;
   const sectionLabel = SECTION_LABELS[article.section] || article.section;
 
@@ -109,7 +130,7 @@ export function bindArticleCardEvents(container, articlesById) {
       const apiKey = Store.getAiKey();
       const statusEl = container.querySelector(`#ai-status-${CSS.escape(article.id)}`);
       if (!apiKey) {
-        if (statusEl) statusEl.innerHTML = `<p class="help-text" style="color:var(--c-orange-600);">Add your Anthropic API key in Settings first.</p>`;
+        if (statusEl) statusEl.innerHTML = `<p class="help-text" style="color:var(--accent-warn);">Add your Anthropic API key in Settings first.</p>`;
         return;
       }
       btn.disabled = true;

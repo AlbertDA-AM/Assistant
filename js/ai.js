@@ -73,7 +73,8 @@ Return a JSON object with exactly these keys:
   },
   "confidence": "High | Medium | Low -- your confidence in this assessment given how much information the article actually provided",
   "decisionMakerTitles": ["likely job titles of relevant decision makers, 2-5 items"],
-  "discoveryQuestions": ["2-4 discovery-call questions a BD rep could ask if they pursued this lead"]
+  "discoveryQuestions": ["2-4 discovery-call questions a BD rep could ask if they pursued this lead"],
+  "actionItems": ["1-3 concrete next steps a BD director could take this week on this specific item, e.g. 'Research X's current technology vendor' or 'Flag to the healthtech practice lead' -- concrete actions, not questions"]
 }`;
   const { parsed, usage } = await callClaude(apiKey, SYSTEM_PROMPT, prompt, 1024);
   return { ...parsed, _usage: usage, _model: ANTHROPIC_MODEL, _generatedAt: new Date().toISOString() };
@@ -92,7 +93,8 @@ export async function analyzeBriefing(apiKey, topDevelopments) {
   "regulatoryChanges": ["0-3 short bullet phrases, only if regulatory items are present in the list"],
   "commercialOpportunities": ["2-4 short bullet phrases, framed as hypotheses"],
   "competitorActivity": ["0-3 short bullet phrases, only if competitor-relevant items are present"],
-  "recommendedReading": ["titles of the 3 single most important items from the list above, verbatim"]
+  "recommendedReading": ["titles of the 3 single most important items from the list above, verbatim"],
+  "actionItems": ["1-3 concrete next steps a BD director could take this week based on today's developments as a whole"]
 }`;
   const { parsed, usage } = await callClaude(apiKey, BRIEFING_SYSTEM_PROMPT, prompt, 1536);
   return { ...parsed, _usage: usage, _model: ANTHROPIC_MODEL, _generatedAt: new Date().toISOString() };

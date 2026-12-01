@@ -24,7 +24,7 @@ export async function renderBookmarks(container) {
       .map(
         (b) => `
       <div class="card">
-        <div class="article-meta-row"><span class="tag" style="background:var(--c-blue-400);">${escapeHtml(SECTION_LABELS[b.section] || b.section)}</span></div>
+        <div class="article-meta-row"><span class="tag" style="background:var(--brand);">${escapeHtml(SECTION_LABELS[b.section] || b.section)}</span></div>
         <a class="article-title" href="${escapeHtml(b.link)}" target="_blank" rel="noopener">${escapeHtml(b.title)}</a>
         <p class="help-text">${escapeHtml(b.source)} · saved ${new Date(b.savedAt).toLocaleDateString()}</p>
         ${notes[b.id] ? `<p class="article-summary">📝 ${escapeHtml(notes[b.id])}</p>` : ''}

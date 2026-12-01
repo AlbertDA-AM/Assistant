@@ -28,16 +28,17 @@ export const EVIDENCE_LABELS = {
   'vendor-reported': 'Vendor-reported',
   'analyst-estimate': 'Analyst estimate',
   'independently-reported': 'Independently reported',
+  'community-discussion': 'Community discussion',
   'ai-generated-interpretation': 'AI-generated interpretation'
 };
 
 export const SECTION_LABELS = {
   'it-services': 'IT Services & Technology',
-  ai: 'Artificial Intelligence',
+  ai: 'AI',
   healthcare: 'Healthcare',
   'life-sciences': 'Life Sciences',
-  'healthtech-medtech': 'HealthTech & MedTech',
-  regulatory: 'Regulatory Intelligence',
+  regulatory: 'Regulatory Compliance',
+  'official-news': 'Official News',
   opportunity: 'Commercial Opportunity Radar',
   research: 'Research & Knowledge Library',
   competitor: 'Competitor Intelligence'

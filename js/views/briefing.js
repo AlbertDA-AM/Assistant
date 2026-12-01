@@ -14,6 +14,7 @@ function execSummaryBlock(briefingAi) {
       ${renderBulletGroup('Commercial opportunities (hypotheses)', briefingAi.commercialOpportunities)}
       ${renderBulletGroup('Competitor activity', briefingAi.competitorActivity)}
       ${renderBulletGroup('Recommended reading', briefingAi.recommendedReading)}
+      ${renderBulletGroup('Action items', briefingAi.actionItems)}
       <p class="help-text">AI-generated interpretation, generated client-side with your own API key — treat opportunity items as hypotheses.</p>
     </div>`;
 }
@@ -65,7 +66,7 @@ export async function renderBriefing(container, { day, date }) {
     const apiKey = Store.getAiKey();
     const statusEl = container.querySelector('#briefing-ai-status');
     if (!apiKey) {
-      statusEl.innerHTML = `<p class="help-text" style="color:var(--c-orange-600);">Add your Anthropic API key in Settings first.</p>`;
+      statusEl.innerHTML = `<p class="help-text" style="color:var(--accent-warn);">Add your Anthropic API key in Settings first.</p>`;
       return;
     }
     briefBtn.disabled = true;

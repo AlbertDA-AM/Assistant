@@ -41,7 +41,7 @@ export async function renderSearch(container, { day, state, initialQuery }) {
       .map((a, i) => {
         const card = renderArticleCard(a, { index: i + 1 });
         return isWatchlistMatch(a)
-          ? card.replace('<div class="article-meta-row">', '<div class="article-meta-row"><span class="tag" style="background:var(--c-yellow-600);color:#2c3337;">⭐ Watchlist</span>')
+          ? card.replace('<div class="article-meta-row">', '<div class="article-meta-row"><span class="tag" style="background:var(--accent-regulatory);color:#fff;">⭐ Watchlist</span>')
           : card;
       })
       .join('');

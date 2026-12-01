@@ -40,7 +40,7 @@ export function renderSectionView(container, { day, sectionKey, state }) {
         if (!status) return card;
         return card.replace(
           '<div class="article-meta-row">',
-          `<div class="article-meta-row"><span class="tag" style="background:var(--c-gray-600);">${status}</span>`
+          `<div class="article-meta-row"><span class="tag" style="background:var(--accent-regulatory);">${status}</span>`
         );
       })
       .join('');

@@ -43,8 +43,8 @@ export const SECTION_ORDER = [
   'ai',
   'healthcare',
   'life-sciences',
-  'healthtech-medtech',
   'regulatory',
+  'official-news',
   'opportunity',
   'research'
 ];

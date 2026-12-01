@@ -4,7 +4,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { fetchRssFeed, fetchPubmed, fetchClinicalTrials, fetchSecEdgarFts } from './lib/adapters.js';
+import { fetchRssFeed, fetchPubmed, fetchClinicalTrials, fetchSecEdgarFts, fetchHackerNews } from './lib/adapters.js';
 import { hashId, normalizeUrl, getDomain, titleTokens, jaccard, todayISO, sleep } from './lib/util.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -17,18 +17,17 @@ const MAX_ITEMS_PER_FEED = 20; // arXiv/some RSS feeds list 100+ items/day; cap 
 const CLUSTER_WINDOW_MS = 72 * 60 * 60 * 1000; // 72h: same-event coverage grouping
 const CLUSTER_SIMILARITY = 0.55;
 
-function resolveEvidenceType(cfg, feedCfg, domain, publisherName) {
+function resolveEvidenceType(cfg, feedCfg, domain) {
+  // Evidence type is resolved only from an explicit per-feed override or an exact domain
+  // match — never from fuzzy substring-matching a Google-News-resolved publisher name
+  // against a domain's first label. That fallback used to exist here but was a real
+  // mislabeling risk (e.g. the brand token for news.ycombinator.com is "news", which is
+  // a substring of countless ordinary publisher names like "Healthcare IT News" — it was
+  // silently tagging unrelated articles as community-discussion). Every feed that needs a
+  // non-default evidence type already sets evidenceOverride explicitly in sources.json.
   if (feedCfg.evidenceOverride) return feedCfg.evidenceOverride;
   const rules = cfg.evidenceDomainRules || {};
   if (domain && rules[domain]) return rules[domain];
-  // try to resolve a Google-News-resolved publisher name against known domains by substring
-  if (publisherName) {
-    const lower = publisherName.toLowerCase();
-    for (const [dom, type] of Object.entries(rules)) {
-      const brand = dom.split('.')[0];
-      if (lower.includes(brand)) return type;
-    }
-  }
   return cfg.defaultEvidenceType || 'independently-reported';
 }
 
@@ -108,7 +107,7 @@ function normalizeItem(raw, { section, sourceName, cfg, feedCfg, competitor }) {
   const link = normalizeUrl(raw.link);
   const domain = raw.domainOverride || getDomain(link);
   const publisherName = raw.publisherOverride || sourceName;
-  const evidenceType = resolveEvidenceType(cfg, feedCfg || {}, domain, raw.publisherOverride);
+  const evidenceType = resolveEvidenceType(cfg, feedCfg || {}, domain);
   const paywalled = isPaywalled(cfg, domain, raw.publisherOverride);
   const publishedAt = raw.publishedAt ? new Date(raw.publishedAt).toISOString() : null;
 
@@ -192,6 +191,8 @@ async function fetchOneFeed(feedCfg, section, cfg, runLog) {
       rawItems = await withRetry(() => fetchClinicalTrials(feedCfg.query));
     } else if (feedCfg.type === 'sec-edgar-fts') {
       rawItems = await withRetry(() => fetchSecEdgarFts(feedCfg.query, { forms: feedCfg.forms || '8-K' }));
+    } else if (feedCfg.type === 'hn') {
+      rawItems = await withRetry(() => fetchHackerNews(feedCfg.query, { minPoints: feedCfg.minPoints || 3 }));
     } else {
       throw new Error(`Unknown feed type: ${feedCfg.type}`);
     }

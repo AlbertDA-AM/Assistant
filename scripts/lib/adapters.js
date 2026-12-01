@@ -106,6 +106,32 @@ export async function fetchSecEdgarFts(query, { forms = '8-K', days = 14, limit 
     .filter(Boolean);
 }
 
+export async function fetchHackerNews(query, { minPoints = 3, limit = 10 } = {}) {
+  // Hacker News's free Algolia search API — no key needed, no meaningful rate limiting
+  // (unlike Reddit's RSS, which was tested during this build and found too aggressively
+  // rate-limited for reliable automated daily use). We link to the HN discussion itself,
+  // not the underlying article, since the point of this source is community reaction/
+  // discussion, tagged with its own 'community-discussion' evidence type.
+  const url = `https://hn.algolia.com/api/v1/search_by_date?query=${encodeURIComponent(
+    query
+  )}&tags=story&hitsPerPage=${limit}&numericFilters=points%3E%3D${minPoints}`;
+  const data = await fetchJson(url);
+  const hits = data?.hits || [];
+  return hits
+    .map((hit) => {
+      if (!hit.objectID || !hit.title) return null;
+      return {
+        title: hit.title,
+        link: `https://news.ycombinator.com/item?id=${hit.objectID}`,
+        publishedAt: hit.created_at || null,
+        rawSummary: `${hit.points ?? 0} points, ${hit.num_comments ?? 0} comments on Hacker News${hit.url ? ` — discussing: ${hit.url}` : ''}`,
+        publisherOverride: 'Hacker News discussion',
+        domainOverride: 'news.ycombinator.com'
+      };
+    })
+    .filter(Boolean);
+}
+
 export async function fetchClinicalTrials(query, pageSize = 8) {
   const url = `https://clinicaltrials.gov/api/v2/studies?query.term=${encodeURIComponent(
     query

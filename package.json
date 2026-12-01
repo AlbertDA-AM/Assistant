@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "fetch": "node scripts/fetch.js",
-    "send-email": "node scripts/send-email.js",
+    "send-weekly-summary": "node scripts/send-weekly-summary.js",
     "serve": "node scripts/serve.js"
   },
   "dependencies": {
