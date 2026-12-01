@@ -1,0 +1,54 @@
+name: Daily intelligence fetch
+
+on:
+  schedule:
+    # 08:00 Asia/Yerevan (UTC+4, no DST) = 04:00 UTC
+    - cron: '0 4 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run mechanical fetch (no AI, no paid API)
+        run: npm run fetch
+
+      - name: Send headlines-only email
+        # Does not fail the whole run if email sending has a problem (e.g. Resend hiccup) —
+        # the data is already committed below regardless.
+        continue-on-error: true
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+        run: npm run send-email
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "signal-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore: daily intelligence update $(date -u +%Y-%m-%d)"
+            git push
+          fi
