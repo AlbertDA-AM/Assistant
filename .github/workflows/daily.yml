@@ -32,15 +32,6 @@ jobs:
       - name: Run mechanical fetch (no AI, no paid API)
         run: npm run fetch
 
-      - name: Send headlines-only email
-        # Does not fail the whole run if email sending has a problem (e.g. Resend hiccup) —
-        # the data is already committed below regardless.
-        continue-on-error: true
-        env:
-          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
-          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
-        run: npm run send-email
-
       - name: Commit and push updated data
         run: |
           git config user.name "signal-bot"
