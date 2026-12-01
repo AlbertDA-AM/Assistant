@@ -1,0 +1,582 @@
+{
+  "startedAt": "2026-11-30T12:28:54.902Z",
+  "sources": [
+    {
+      "section": "it-services",
+      "name": "TechCrunch",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "it-services",
+      "name": "Ars Technica",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "it-services",
+      "name": "The Register",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "it-services",
+      "name": "InfoWorld",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "it-services",
+      "name": "ZDNet",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "it-services",
+      "name": "CIO.com",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "it-services",
+      "name": "Computer Weekly",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "it-services",
+      "name": "VentureBeat",
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 429"
+    },
+    {
+      "section": "it-services",
+      "name": "Google News: IT services outsourcing",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "it-services",
+      "name": "Google News: Cloud modernization enterprise",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "section": "ai",
+      "name": "arXiv cs.AI",
+      "status": "ok",
+      "itemCount": 0
+    },
+    {
+      "section": "ai",
+      "name": "arXiv cs.CL",
+      "status": "ok",
+      "itemCount": 0
+    },
+    {
+      "section": "ai",
+      "name": "MIT Technology Review",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "section": "ai",
+      "name": "OpenAI Blog",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "ai",
+      "name": "Google AI Blog",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "ai",
+      "name": "The Verge: AI",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "section": "ai",
+      "name": "VentureBeat AI",
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 429"
+    },
+    {
+      "section": "ai",
+      "name": "Google News: Anthropic",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "ai",
+      "name": "Google News: Generative AI in healthcare",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "ai",
+      "name": "Google News: AI regulation",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "healthcare",
+      "name": "STAT News",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "healthcare",
+      "name": "Healthcare Dive",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "section": "healthcare",
+      "name": "Fierce Healthcare",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "section": "healthcare",
+      "name": "Google News: MedCity News",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "healthcare",
+      "name": "Google News: Modern Healthcare",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "healthcare",
+      "name": "Google News: HealthLeaders",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "section": "healthcare",
+      "name": "Google News: HHS healthcare policy",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "healthcare",
+      "name": "Google News: Value-based care",
+      "status": "ok",
+      "itemCount": 13
+    },
+    {
+      "section": "healthcare",
+      "name": "Google News: Healthcare workforce",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "life-sciences",
+      "name": "FiercePharma",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "section": "life-sciences",
+      "name": "Endpoints News",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "life-sciences",
+      "name": "BioPharma Dive",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "section": "life-sciences",
+      "name": "Google News: Clinical Trials Arena",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "life-sciences",
+      "name": "ScienceDaily: Health & Medicine",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "life-sciences",
+      "name": "arXiv q-bio",
+      "status": "ok",
+      "itemCount": 0
+    },
+    {
+      "section": "life-sciences",
+      "name": "ClinicalTrials.gov: AI & digital trials",
+      "status": "ok",
+      "itemCount": 8
+    },
+    {
+      "section": "life-sciences",
+      "name": "Google News: GenomeWeb",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "life-sciences",
+      "name": "Google News: Clinical trial data modernization",
+      "status": "ok",
+      "itemCount": 4
+    },
+    {
+      "section": "healthtech-medtech",
+      "name": "MedTech Dive",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "section": "healthtech-medtech",
+      "name": "Google News: Healthcare IT News",
+      "status": "ok",
+      "itemCount": 12
+    },
+    {
+      "section": "healthtech-medtech",
+      "name": "Google News: MassDevice",
+      "status": "ok",
+      "itemCount": 9
+    },
+    {
+      "section": "healthtech-medtech",
+      "name": "Google News: MobiHealthNews",
+      "status": "ok",
+      "itemCount": 17
+    },
+    {
+      "section": "healthtech-medtech",
+      "name": "Google News: Medical device software FDA clearance",
+      "status": "ok",
+      "itemCount": 18
+    },
+    {
+      "section": "healthtech-medtech",
+      "name": "Google News: Digital health funding",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "healthtech-medtech",
+      "name": "Google News: AI medical device",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "healthtech-medtech",
+      "name": "Google News: Health data interoperability",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "regulatory",
+      "name": "FDA Press Releases",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "regulatory",
+      "name": "FDA Recalls",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "regulatory",
+      "name": "NIST News",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "regulatory",
+      "name": "Google News: CMS healthcare regulation",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "regulatory",
+      "name": "Google News: MHRA",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "regulatory",
+      "name": "Google News: EMA European Medicines Agency",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "regulatory",
+      "name": "Google News: HIPAA update",
+      "status": "ok",
+      "itemCount": 12
+    },
+    {
+      "section": "regulatory",
+      "name": "Google News: Federal Register healthcare rule",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "opportunity",
+      "name": "Google News: Digital health partnership",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "opportunity",
+      "name": "Google News: EHR vendor selection/RFP",
+      "status": "ok",
+      "itemCount": 1
+    },
+    {
+      "section": "opportunity",
+      "name": "Google News: Hospital technology modernization",
+      "status": "ok",
+      "itemCount": 2
+    },
+    {
+      "section": "opportunity",
+      "name": "Google News: Life sciences data platform partnership",
+      "status": "ok",
+      "itemCount": 7
+    },
+    {
+      "section": "opportunity",
+      "name": "Google News: Medical device software outsourcing",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "section": "opportunity",
+      "name": "Google News: Payer technology modernization",
+      "status": "ok",
+      "itemCount": 0
+    },
+    {
+      "section": "opportunity",
+      "name": "Google News: Healthcare M&A technology integration",
+      "status": "ok",
+      "itemCount": 7
+    },
+    {
+      "section": "opportunity",
+      "name": "Google News: Health system cloud migration",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "section": "opportunity",
+      "name": "SEC EDGAR: Healthcare technology partnership filings",
+      "status": "ok",
+      "itemCount": 8
+    },
+    {
+      "section": "opportunity",
+      "name": "SEC EDGAR: Digital health acquisition filings",
+      "status": "ok",
+      "itemCount": 8
+    },
+    {
+      "section": "research",
+      "name": "arXiv cs.AI (preprints)",
+      "status": "ok",
+      "itemCount": 0
+    },
+    {
+      "section": "research",
+      "name": "arXiv q-bio (preprints)",
+      "status": "ok",
+      "itemCount": 0
+    },
+    {
+      "section": "research",
+      "name": "McKinsey Insights",
+      "status": "ok",
+      "itemCount": 4
+    },
+    {
+      "section": "research",
+      "name": "PubMed: AI in healthcare",
+      "status": "ok",
+      "itemCount": 8
+    },
+    {
+      "section": "research",
+      "name": "PubMed: digital health clinical trials",
+      "status": "ok",
+      "itemCount": 8
+    },
+    {
+      "section": "research",
+      "name": "Google News: Deloitte Insights healthcare",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "section": "research",
+      "name": "Google News: BCG healthcare report",
+      "status": "ok",
+      "itemCount": 11
+    },
+    {
+      "section": "research",
+      "name": "Google News: Gartner healthcare IT",
+      "status": "ok",
+      "itemCount": 18
+    },
+    {
+      "section": "competitor",
+      "name": "DataArt",
+      "status": "ok",
+      "itemCount": 2
+    },
+    {
+      "section": "competitor",
+      "name": "EPAM Systems",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "competitor",
+      "name": "Globant",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "competitor",
+      "name": "Endava",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "competitor",
+      "name": "SoftServe",
+      "status": "ok",
+      "itemCount": 3
+    },
+    {
+      "section": "competitor",
+      "name": "Grid Dynamics",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "competitor",
+      "name": "Luxoft",
+      "status": "ok",
+      "itemCount": 0
+    },
+    {
+      "section": "competitor",
+      "name": "Intellias",
+      "status": "ok",
+      "itemCount": 1
+    },
+    {
+      "section": "competitor",
+      "name": "Accenture",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "competitor",
+      "name": "Cognizant",
+      "status": "ok",
+      "itemCount": 19
+    },
+    {
+      "section": "competitor",
+      "name": "Infosys",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "competitor",
+      "name": "TCS",
+      "status": "ok",
+      "itemCount": 16
+    },
+    {
+      "section": "competitor",
+      "name": "Deloitte",
+      "status": "ok",
+      "itemCount": 11
+    },
+    {
+      "section": "competitor",
+      "name": "Capgemini",
+      "status": "ok",
+      "itemCount": 3
+    },
+    {
+      "section": "competitor",
+      "name": "Thoughtworks",
+      "status": "ok",
+      "itemCount": 8
+    },
+    {
+      "section": "competitor",
+      "name": "HCLTech",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "section": "competitor",
+      "name": "Wipro",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "competitor",
+      "name": "Persistent Systems",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "competitor",
+      "name": "NTT DATA",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "section": "competitor",
+      "name": "Chartis",
+      "status": "ok",
+      "itemCount": 0
+    },
+    {
+      "section": "competitor",
+      "name": "Nordic",
+      "status": "ok",
+      "itemCount": 3
+    },
+    {
+      "section": "competitor",
+      "name": "Impact Advisors",
+      "status": "ok",
+      "itemCount": 2
+    },
+    {
+      "section": "competitor",
+      "name": "Huron",
+      "status": "ok",
+      "itemCount": 7
+    }
+  ],
+  "finishedAt": "2026-11-30T12:30:13.802Z",
+  "failedCount": 2,
+  "totalSources": 95,
+  "totalArticles": 1174,
+  "date": "2026-11-30"
+}

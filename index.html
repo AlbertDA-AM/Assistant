@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Signal — DataArt Healthcare &amp; Life Sciences Intelligence</title>
+  <meta name="description" content="Personal daily market intelligence across IT services, AI, healthcare, life sciences, HealthTech/MedTech, competitors, commercial opportunities, research and regulation.">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="sidebar">
+      <div class="sidebar-brand">Signal</div>
+      <div id="sidebar-nav"></div>
+      <div class="sidebar-footer" id="sidebar-footer">Loading…</div>
+    </nav>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-search">
+          <input type="text" id="global-search-input" placeholder="Search everything… (press Enter)">
+        </div>
+        <div class="topbar-meta" id="topbar-meta">Loading…</div>
+        <button class="btn" id="refresh-btn" title="Reloads the latest committed data — it cannot trigger a new live fetch from this static site">Refresh now</button>
+      </header>
+      <main class="content" id="content"></main>
+    </div>
+  </div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

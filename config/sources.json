@@ -1,0 +1,195 @@
+{
+  "_comment": "All feeds below were verified reachable (HTTP 200, valid RSS/Atom/JSON) during the build. Google News RSS search (news.google.com/rss/search) is used as a reliable free fallback for publishers that block automated fetching (403s observed: Modern Healthcare, HealthLeaders, GenomeWeb, MassDevice, MobiHealthNews, Healthcare IT News) and for tracking individual competitor companies. type='rss' is parsed with rss-parser; type='pubmed', 'ctgov', 'sec-edgar' use dedicated adapters in scripts/fetch.js.",
+
+  "sections": {
+    "it-services": {
+      "label": "IT Services & Technology",
+      "color": "--c-blue-400",
+      "feeds": [
+        { "name": "TechCrunch", "url": "https://techcrunch.com/feed/", "type": "rss" },
+        { "name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "type": "rss" },
+        { "name": "The Register", "url": "https://www.theregister.com/headlines.atom", "type": "rss" },
+        { "name": "InfoWorld", "url": "https://www.infoworld.com/feed/", "type": "rss" },
+        { "name": "ZDNet", "url": "https://www.zdnet.com/rss.xml", "type": "rss" },
+        { "name": "CIO.com", "url": "https://www.cio.com/feed/", "type": "rss" },
+        { "name": "Computer Weekly", "url": "https://www.computerweekly.com/rss/All-Computer-Weekly-content.xml", "type": "rss" },
+        { "name": "VentureBeat", "url": "https://venturebeat.com/feed/", "type": "rss" },
+        { "name": "Google News: IT services outsourcing", "url": "https://news.google.com/rss/search?q=%22IT+services%22+outsourcing+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Cloud modernization enterprise", "url": "https://news.google.com/rss/search?q=%22cloud+modernization%22+enterprise+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" }
+      ]
+    },
+    "ai": {
+      "label": "Artificial Intelligence",
+      "color": "--c-purple-600",
+      "feeds": [
+        { "name": "arXiv cs.AI", "url": "https://export.arxiv.org/rss/cs.AI", "type": "rss" },
+        { "name": "arXiv cs.CL", "url": "https://export.arxiv.org/rss/cs.CL", "type": "rss" },
+        { "name": "MIT Technology Review", "url": "https://www.technologyreview.com/feed/", "type": "rss" },
+        { "name": "OpenAI Blog", "url": "https://openai.com/blog/rss.xml", "type": "rss" },
+        { "name": "Google AI Blog", "url": "https://blog.google/technology/ai/rss/", "type": "rss" },
+        { "name": "The Verge: AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "type": "rss" },
+        { "name": "VentureBeat AI", "url": "https://venturebeat.com/category/ai/feed/", "type": "rss" },
+        { "name": "Google News: Anthropic", "url": "https://news.google.com/rss/search?q=%22Anthropic%22+AI+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Generative AI in healthcare", "url": "https://news.google.com/rss/search?q=%22generative+AI%22+healthcare+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: AI regulation", "url": "https://news.google.com/rss/search?q=%22AI+regulation%22+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" }
+      ]
+    },
+    "healthcare": {
+      "label": "Healthcare",
+      "color": "--c-turquoise-400",
+      "feeds": [
+        { "name": "STAT News", "url": "https://www.statnews.com/feed/", "type": "rss" },
+        { "name": "Healthcare Dive", "url": "https://www.healthcaredive.com/feeds/news/", "type": "rss" },
+        { "name": "Fierce Healthcare", "url": "https://www.fiercehealthcare.com/rss.xml", "type": "rss" },
+        { "name": "Google News: MedCity News", "url": "https://news.google.com/rss/search?q=site:medcitynews.com+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Modern Healthcare", "url": "https://news.google.com/rss/search?q=site:modernhealthcare.com+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: HealthLeaders", "url": "https://news.google.com/rss/search?q=site:healthleadersmedia.com+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: HHS healthcare policy", "url": "https://news.google.com/rss/search?q=%22HHS%22+healthcare+policy+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Value-based care", "url": "https://news.google.com/rss/search?q=%22value-based+care%22+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Healthcare workforce", "url": "https://news.google.com/rss/search?q=healthcare+workforce+shortage+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" }
+      ]
+    },
+    "life-sciences": {
+      "label": "Life Sciences",
+      "color": "--c-sky-400",
+      "feeds": [
+        { "name": "FiercePharma", "url": "https://www.fiercepharma.com/rss.xml", "type": "rss" },
+        { "name": "Endpoints News", "url": "https://endpts.com/feed/", "type": "rss" },
+        { "name": "BioPharma Dive", "url": "https://www.biopharmadive.com/feeds/news/", "type": "rss" },
+        { "name": "Google News: Clinical Trials Arena", "url": "https://news.google.com/rss/search?q=site:clinicaltrialsarena.com+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "ScienceDaily: Health & Medicine", "url": "https://www.sciencedaily.com/rss/health_medicine.xml", "type": "rss" },
+        { "name": "arXiv q-bio", "url": "https://export.arxiv.org/rss/q-bio", "type": "rss" },
+        { "name": "ClinicalTrials.gov: AI & digital trials", "type": "ctgov", "query": "artificial intelligence OR digital health" },
+        { "name": "Google News: GenomeWeb", "url": "https://news.google.com/rss/search?q=site:genomeweb.com+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Clinical trial data modernization", "url": "https://news.google.com/rss/search?q=%22clinical+trial%22+data+modernization+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" }
+      ]
+    },
+    "healthtech-medtech": {
+      "label": "HealthTech & MedTech",
+      "color": "--c-orange-600",
+      "feeds": [
+        { "name": "MedTech Dive", "url": "https://www.medtechdive.com/feeds/news/", "type": "rss" },
+        { "name": "Google News: Healthcare IT News", "url": "https://news.google.com/rss/search?q=site:healthcareitnews.com+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: MassDevice", "url": "https://news.google.com/rss/search?q=site:massdevice.com+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: MobiHealthNews", "url": "https://news.google.com/rss/search?q=site:mobihealthnews.com+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Medical device software FDA clearance", "url": "https://news.google.com/rss/search?q=%22medical+device%22+software+FDA+clearance+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Digital health funding", "url": "https://news.google.com/rss/search?q=%22digital+health%22+funding+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: AI medical device", "url": "https://news.google.com/rss/search?q=%22AI%22+%22medical+device%22+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Health data interoperability", "url": "https://news.google.com/rss/search?q=health+data+interoperability+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" }
+      ]
+    },
+    "regulatory": {
+      "label": "Regulatory Intelligence",
+      "color": "--c-yellow-600",
+      "feeds": [
+        { "name": "FDA Press Releases", "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml", "type": "rss", "evidenceOverride": "official" },
+        { "name": "FDA Recalls", "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml", "type": "rss", "evidenceOverride": "official" },
+        { "name": "NIST News", "url": "https://www.nist.gov/news-events/news/rss.xml", "type": "rss", "evidenceOverride": "official" },
+        { "name": "Google News: CMS healthcare regulation", "url": "https://news.google.com/rss/search?q=%22CMS%22+healthcare+regulation+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: MHRA", "url": "https://news.google.com/rss/search?q=MHRA+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: EMA European Medicines Agency", "url": "https://news.google.com/rss/search?q=%22European+Medicines+Agency%22+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: HIPAA update", "url": "https://news.google.com/rss/search?q=HIPAA+update+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Federal Register healthcare rule", "url": "https://news.google.com/rss/search?q=%22Federal+Register%22+healthcare+rule+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" }
+      ]
+    },
+    "opportunity": {
+      "label": "Commercial Opportunity Radar (signals)",
+      "color": "--c-turquoise-800",
+      "feeds": [
+        { "name": "Google News: Digital health partnership", "url": "https://news.google.com/rss/search?q=%22digital+health%22+partnership+announced+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: EHR vendor selection/RFP", "url": "https://news.google.com/rss/search?q=EHR+(%22vendor+selection%22+OR+RFP)+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Hospital technology modernization", "url": "https://news.google.com/rss/search?q=hospital+%22technology+modernization%22+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Life sciences data platform partnership", "url": "https://news.google.com/rss/search?q=%22life+sciences%22+%22data+platform%22+partnership+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Medical device software outsourcing", "url": "https://news.google.com/rss/search?q=%22medical+device%22+software+outsourcing+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Payer technology modernization", "url": "https://news.google.com/rss/search?q=payer+%22technology+modernization%22+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Healthcare M&A technology integration", "url": "https://news.google.com/rss/search?q=healthcare+(merger+OR+acquisition)+%22technology+integration%22+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "Google News: Health system cloud migration", "url": "https://news.google.com/rss/search?q=health+system+%22cloud+migration%22+when:7d&hl=en-US&gl=US&ceid=US:en", "type": "rss" },
+        { "name": "SEC EDGAR: Healthcare technology partnership filings", "type": "sec-edgar-fts", "query": "healthcare technology partnership", "forms": "8-K" },
+        { "name": "SEC EDGAR: Digital health acquisition filings", "type": "sec-edgar-fts", "query": "digital health acquisition", "forms": "8-K" }
+      ]
+    },
+    "research": {
+      "label": "Research & Knowledge Library",
+      "color": "--c-blue-600",
+      "feeds": [
+        { "name": "arXiv cs.AI (preprints)", "url": "https://export.arxiv.org/rss/cs.AI", "type": "rss", "evidenceOverride": "preprint" },
+        { "name": "arXiv q-bio (preprints)", "url": "https://export.arxiv.org/rss/q-bio", "type": "rss", "evidenceOverride": "preprint" },
+        { "name": "McKinsey Insights", "url": "https://www.mckinsey.com/insights/rss", "type": "rss", "evidenceOverride": "analyst-estimate", "requireKeywords": ["health", "pharma", "life scien", "biotech", "medtech", "clinical", "hospital", "payer", "provider"] },
+        { "name": "PubMed: AI in healthcare", "type": "pubmed", "query": "artificial intelligence healthcare", "evidenceOverride": "peer-reviewed" },
+        { "name": "PubMed: digital health clinical trials", "type": "pubmed", "query": "digital health clinical trials", "evidenceOverride": "peer-reviewed" },
+        { "name": "Google News: Deloitte Insights healthcare", "url": "https://news.google.com/rss/search?q=%22Deloitte+Insights%22+healthcare+when:14d&hl=en-US&gl=US&ceid=US:en", "type": "rss", "evidenceOverride": "analyst-estimate" },
+        { "name": "Google News: BCG healthcare report", "url": "https://news.google.com/rss/search?q=%22BCG%22+healthcare+report+when:14d&hl=en-US&gl=US&ceid=US:en", "type": "rss", "evidenceOverride": "analyst-estimate" },
+        { "name": "Google News: Gartner healthcare IT", "url": "https://news.google.com/rss/search?q=%22Gartner%22+healthcare+IT+when:14d&hl=en-US&gl=US&ceid=US:en", "type": "rss", "evidenceOverride": "analyst-estimate" }
+      ]
+    }
+  },
+
+  "competitors": [
+    { "name": "DataArt", "query": "\"DataArt\"", "isOwn": true },
+    { "name": "EPAM Systems", "query": "\"EPAM Systems\"" },
+    { "name": "Globant", "query": "\"Globant\"" },
+    { "name": "Endava", "query": "\"Endava\"" },
+    { "name": "SoftServe", "query": "\"SoftServe\"" },
+    { "name": "Grid Dynamics", "query": "\"Grid Dynamics\"" },
+    { "name": "Luxoft", "query": "\"Luxoft\"" },
+    { "name": "Intellias", "query": "\"Intellias\"" },
+    { "name": "Accenture", "query": "\"Accenture\" healthcare" },
+    { "name": "Cognizant", "query": "\"Cognizant\" healthcare" },
+    { "name": "Infosys", "query": "\"Infosys\" healthcare" },
+    { "name": "TCS", "query": "\"Tata Consultancy Services\" healthcare" },
+    { "name": "Deloitte", "query": "\"Deloitte\" healthcare technology" },
+    { "name": "Capgemini", "query": "\"Capgemini\" healthcare" },
+    { "name": "Thoughtworks", "query": "\"Thoughtworks\"" },
+    { "name": "HCLTech", "query": "\"HCLTech\" healthcare" },
+    { "name": "Wipro", "query": "\"Wipro\" healthcare" },
+    { "name": "Persistent Systems", "query": "\"Persistent Systems\"" },
+    { "name": "NTT DATA", "query": "\"NTT DATA\" healthcare" },
+    { "name": "Chartis", "query": "\"Chartis Group\" healthcare" },
+    { "name": "Nordic", "query": "\"Nordic\" healthcare IT consulting" },
+    { "name": "Impact Advisors", "query": "\"Impact Advisors\" healthcare" },
+    { "name": "Huron", "query": "\"Huron Consulting\" healthcare" }
+  ],
+
+  "evidenceDomainRules": {
+    "fda.gov": "official",
+    "cms.gov": "official",
+    "hhs.gov": "official",
+    "nist.gov": "official",
+    "ema.europa.eu": "official",
+    "federalregister.gov": "official",
+    "sec.gov": "official",
+    "clinicaltrials.gov": "official",
+    "ncbi.nlm.nih.gov": "peer-reviewed",
+    "pubmed.ncbi.nlm.nih.gov": "peer-reviewed",
+    "arxiv.org": "preprint",
+    "export.arxiv.org": "preprint",
+    "openai.com": "vendor-reported",
+    "anthropic.com": "vendor-reported",
+    "blog.google": "vendor-reported",
+    "mckinsey.com": "analyst-estimate",
+    "bcg.com": "analyst-estimate",
+    "gartner.com": "analyst-estimate",
+    "forrester.com": "analyst-estimate",
+    "deloitte.com": "analyst-estimate",
+    "deloitte.com/insights": "analyst-estimate"
+  },
+
+  "paywalledOutlets": [
+    "ft.com", "wsj.com", "bloomberg.com", "economist.com", "hbr.org"
+  ],
+
+  "defaultEvidenceType": "independently-reported",
+
+  "importanceScoring": {
+    "sourceTier": {
+      "tier1Weight": 40,
+      "tier2Weight": 30,
+      "tier3Weight": 20,
+      "tier1Domains": ["fda.gov", "cms.gov", "hhs.gov", "nist.gov", "ema.europa.eu", "federalregister.gov", "sec.gov", "clinicaltrials.gov"],
+      "tier2Domains": ["statnews.com", "fiercehealthcare.com", "fiercepharma.com", "endpts.com", "biopharmadive.com", "healthcaredive.com", "medtechdive.com", "techcrunch.com", "technologyreview.com", "arstechnica.com", "mckinsey.com"]
+    },
+    "recency": { "within24hWeight": 30, "within48hWeight": 20, "within7dWeight": 10, "olderWeight": 0 },
+    "keywordWeightPerMatch": 10,
+    "keywordWeightCap": 30
+  }
+}
