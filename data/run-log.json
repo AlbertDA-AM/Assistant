@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-01T17:24:29.690Z",
+  "startedAt": "2026-12-03T03:17:18.688Z",
   "sources": [
     {
       "section": "it-services",
@@ -54,7 +54,7 @@
       "section": "it-services",
       "name": "Google News: IT services outsourcing",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 15
     },
     {
       "section": "it-services",
@@ -72,7 +72,7 @@
       "section": "ai",
       "name": "arXiv cs.AI",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 0
     },
     {
       "section": "ai",
@@ -150,8 +150,9 @@
     {
       "section": "healthcare",
       "name": "Fierce Healthcare",
-      "status": "ok",
-      "itemCount": 10
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 403"
     },
     {
       "section": "healthcare",
@@ -169,7 +170,7 @@
       "section": "healthcare",
       "name": "Google News: HealthLeaders",
       "status": "ok",
-      "itemCount": 11
+      "itemCount": 10
     },
     {
       "section": "healthcare",
@@ -181,7 +182,7 @@
       "section": "healthcare",
       "name": "Google News: Value-based care",
       "status": "ok",
-      "itemCount": 17
+      "itemCount": 20
     },
     {
       "section": "healthcare",
@@ -193,19 +194,19 @@
       "section": "healthcare",
       "name": "Google News: Healthcare IT News",
       "status": "ok",
-      "itemCount": 16
+      "itemCount": 15
     },
     {
       "section": "healthcare",
       "name": "Google News: MobiHealthNews",
       "status": "ok",
-      "itemCount": 16
+      "itemCount": 15
     },
     {
       "section": "healthcare",
       "name": "Google News: Digital health funding",
       "status": "ok",
-      "itemCount": 17
+      "itemCount": 20
     },
     {
       "section": "healthcare",
@@ -222,8 +223,9 @@
     {
       "section": "life-sciences",
       "name": "FiercePharma",
-      "status": "ok",
-      "itemCount": 10
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 403"
     },
     {
       "section": "life-sciences",
@@ -271,7 +273,7 @@
       "section": "life-sciences",
       "name": "Google News: Clinical trial data modernization",
       "status": "ok",
-      "itemCount": 6
+      "itemCount": 5
     },
     {
       "section": "life-sciences",
@@ -283,7 +285,7 @@
       "section": "life-sciences",
       "name": "Google News: MassDevice",
       "status": "ok",
-      "itemCount": 13
+      "itemCount": 14
     },
     {
       "section": "life-sciences",
@@ -331,13 +333,13 @@
       "section": "regulatory",
       "name": "Google News: HIPAA update",
       "status": "ok",
-      "itemCount": 17
+      "itemCount": 20
     },
     {
       "section": "regulatory",
       "name": "Google News: Federal Register healthcare rule",
       "status": "ok",
-      "itemCount": 11
+      "itemCount": 20
     },
     {
       "section": "regulatory",
@@ -349,7 +351,7 @@
       "section": "regulatory",
       "name": "Google News: EU AI Act compliance",
       "status": "ok",
-      "itemCount": 17
+      "itemCount": 20
     },
     {
       "section": "official-news",
@@ -397,19 +399,19 @@
       "section": "opportunity",
       "name": "Google News: Hospital technology modernization",
       "status": "ok",
-      "itemCount": 2
+      "itemCount": 4
     },
     {
       "section": "opportunity",
       "name": "Google News: Life sciences data platform partnership",
       "status": "ok",
-      "itemCount": 6
+      "itemCount": 10
     },
     {
       "section": "opportunity",
       "name": "Google News: Medical device software outsourcing",
       "status": "ok",
-      "itemCount": 15
+      "itemCount": 20
     },
     {
       "section": "opportunity",
@@ -421,13 +423,13 @@
       "section": "opportunity",
       "name": "Google News: Healthcare M&A technology integration",
       "status": "ok",
-      "itemCount": 6
+      "itemCount": 8
     },
     {
       "section": "opportunity",
       "name": "Google News: Health system cloud migration",
       "status": "ok",
-      "itemCount": 10
+      "itemCount": 20
     },
     {
       "section": "opportunity",
@@ -445,7 +447,7 @@
       "section": "research",
       "name": "arXiv cs.AI (preprints)",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 0
     },
     {
       "section": "research",
@@ -457,7 +459,7 @@
       "section": "research",
       "name": "McKinsey Insights",
       "status": "ok",
-      "itemCount": 5
+      "itemCount": 4
     },
     {
       "section": "research",
@@ -481,13 +483,13 @@
       "section": "research",
       "name": "Google News: BCG healthcare report",
       "status": "ok",
-      "itemCount": 13
+      "itemCount": 11
     },
     {
       "section": "research",
       "name": "Google News: Gartner healthcare IT",
       "status": "ok",
-      "itemCount": 15
+      "itemCount": 16
     },
     {
       "section": "competitor",
@@ -517,7 +519,7 @@
       "section": "competitor",
       "name": "SoftServe",
       "status": "ok",
-      "itemCount": 5
+      "itemCount": 2
     },
     {
       "section": "competitor",
@@ -535,7 +537,7 @@
       "section": "competitor",
       "name": "Intellias",
       "status": "ok",
-      "itemCount": 4
+      "itemCount": 1
     },
     {
       "section": "competitor",
@@ -553,43 +555,43 @@
       "section": "competitor",
       "name": "Infosys",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 12
     },
     {
       "section": "competitor",
       "name": "TCS",
       "status": "ok",
-      "itemCount": 15
+      "itemCount": 20
     },
     {
       "section": "competitor",
       "name": "Deloitte",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 15
     },
     {
       "section": "competitor",
       "name": "Capgemini",
       "status": "ok",
-      "itemCount": 1
+      "itemCount": 3
     },
     {
       "section": "competitor",
       "name": "Thoughtworks",
       "status": "ok",
-      "itemCount": 8
+      "itemCount": 6
     },
     {
       "section": "competitor",
       "name": "HCLTech",
       "status": "ok",
-      "itemCount": 6
+      "itemCount": 4
     },
     {
       "section": "competitor",
       "name": "Wipro",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 7
     },
     {
       "section": "competitor",
@@ -601,7 +603,7 @@
       "section": "competitor",
       "name": "NTT DATA",
       "status": "ok",
-      "itemCount": 17
+      "itemCount": 15
     },
     {
       "section": "competitor",
@@ -613,7 +615,7 @@
       "section": "competitor",
       "name": "Nordic",
       "status": "ok",
-      "itemCount": 5
+      "itemCount": 6
     },
     {
       "section": "competitor",
@@ -625,12 +627,12 @@
       "section": "competitor",
       "name": "Huron",
       "status": "ok",
-      "itemCount": 8
+      "itemCount": 9
     }
   ],
-  "finishedAt": "2026-12-01T17:25:34.882Z",
-  "failedCount": 2,
+  "finishedAt": "2026-12-03T03:18:25.861Z",
+  "failedCount": 4,
   "totalSources": 104,
-  "totalArticles": 1309,
-  "date": "2026-12-01"
+  "totalArticles": 1254,
+  "date": "2026-12-03"
 }
