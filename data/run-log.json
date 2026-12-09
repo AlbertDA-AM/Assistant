@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-08T14:59:53.238Z",
+  "startedAt": "2026-12-09T17:29:45.752Z",
   "sources": [
     {
       "section": "it-services",
@@ -53,16 +53,14 @@
     {
       "section": "it-services",
       "name": "Google News: IT services outsourcing",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "it-services",
       "name": "Google News: Cloud modernization enterprise",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "it-services",
@@ -74,14 +72,13 @@
       "section": "ai",
       "name": "arXiv cs.AI",
       "status": "ok",
-      "itemCount": 0
+      "itemCount": 20
     },
     {
       "section": "ai",
       "name": "arXiv cs.CL",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 403"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "ai",
@@ -117,29 +114,26 @@
     {
       "section": "ai",
       "name": "Google News: Anthropic",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "ai",
       "name": "Google News: Generative AI in healthcare",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 429"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "ai",
       "name": "Google News: AI regulation",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "ai",
       "name": "Hacker News: Generative AI / agents discussion",
       "status": "ok",
-      "itemCount": 10
+      "itemCount": 2
     },
     {
       "section": "healthcare",
@@ -162,72 +156,62 @@
     {
       "section": "healthcare",
       "name": "Google News: MedCity News",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 429"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "healthcare",
       "name": "Google News: Modern Healthcare",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "healthcare",
       "name": "Google News: HealthLeaders",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 429"
+      "status": "ok",
+      "itemCount": 19
     },
     {
       "section": "healthcare",
       "name": "Google News: HHS healthcare policy",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "healthcare",
       "name": "Google News: Value-based care",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "healthcare",
       "name": "Google News: Healthcare workforce",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "healthcare",
       "name": "Google News: Healthcare IT News",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "healthcare",
       "name": "Google News: MobiHealthNews",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "healthcare",
       "name": "Google News: Digital health funding",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "healthcare",
       "name": "Google News: Health data interoperability",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "healthcare",
@@ -256,9 +240,8 @@
     {
       "section": "life-sciences",
       "name": "Google News: Clinical Trials Arena",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "life-sciences",
@@ -269,9 +252,8 @@
     {
       "section": "life-sciences",
       "name": "arXiv q-bio",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 403"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "life-sciences",
@@ -282,16 +264,14 @@
     {
       "section": "life-sciences",
       "name": "Google News: GenomeWeb",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "life-sciences",
       "name": "Google News: Clinical trial data modernization",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 5
     },
     {
       "section": "life-sciences",
@@ -302,16 +282,14 @@
     {
       "section": "life-sciences",
       "name": "Google News: MassDevice",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 15
     },
     {
       "section": "life-sciences",
       "name": "Google News: AI medical device",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "life-sciences",
@@ -334,51 +312,44 @@
     {
       "section": "regulatory",
       "name": "Google News: CMS healthcare regulation",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "regulatory",
       "name": "Google News: MHRA",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "regulatory",
       "name": "Google News: EMA European Medicines Agency",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "regulatory",
       "name": "Google News: HIPAA update",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "regulatory",
       "name": "Google News: Federal Register healthcare rule",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "regulatory",
       "name": "Google News: Medical device software FDA clearance",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "regulatory",
       "name": "Google News: EU AI Act compliance",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "official-news",
@@ -413,58 +384,50 @@
     {
       "section": "opportunity",
       "name": "Google News: Digital health partnership",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "opportunity",
       "name": "Google News: EHR vendor selection/RFP",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 0
     },
     {
       "section": "opportunity",
       "name": "Google News: Hospital technology modernization",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 6
     },
     {
       "section": "opportunity",
       "name": "Google News: Life sciences data platform partnership",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 11
     },
     {
       "section": "opportunity",
       "name": "Google News: Medical device software outsourcing",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "opportunity",
       "name": "Google News: Payer technology modernization",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 0
     },
     {
       "section": "opportunity",
       "name": "Google News: Healthcare M&A technology integration",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "section": "opportunity",
       "name": "Google News: Health system cloud migration",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "opportunity",
@@ -482,14 +445,13 @@
       "section": "research",
       "name": "arXiv cs.AI (preprints)",
       "status": "ok",
-      "itemCount": 0
+      "itemCount": 20
     },
     {
       "section": "research",
       "name": "arXiv q-bio (preprints)",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 403"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "research",
@@ -512,189 +474,163 @@
     {
       "section": "research",
       "name": "Google News: Deloitte Insights healthcare",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "section": "research",
       "name": "Google News: BCG healthcare report",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 14
     },
     {
       "section": "research",
       "name": "Google News: Gartner healthcare IT",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 15
     },
     {
       "section": "competitor",
       "name": "DataArt",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 2
     },
     {
       "section": "competitor",
       "name": "EPAM Systems",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "competitor",
       "name": "Globant",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "competitor",
       "name": "Endava",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "competitor",
       "name": "SoftServe",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 7
     },
     {
       "section": "competitor",
       "name": "Grid Dynamics",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "competitor",
       "name": "Luxoft",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 5
     },
     {
       "section": "competitor",
       "name": "Intellias",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 3
     },
     {
       "section": "competitor",
       "name": "Accenture",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "competitor",
       "name": "Cognizant",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "competitor",
       "name": "Infosys",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "competitor",
       "name": "TCS",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "competitor",
       "name": "Deloitte",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "competitor",
       "name": "Capgemini",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 4
     },
     {
       "section": "competitor",
       "name": "Thoughtworks",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 7
     },
     {
       "section": "competitor",
       "name": "HCLTech",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 11
     },
     {
       "section": "competitor",
       "name": "Wipro",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 14
     },
     {
       "section": "competitor",
       "name": "Persistent Systems",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 20
     },
     {
       "section": "competitor",
       "name": "NTT DATA",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 13
     },
     {
       "section": "competitor",
       "name": "Chartis",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 4
     },
     {
       "section": "competitor",
       "name": "Nordic",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 3
     },
     {
       "section": "competitor",
       "name": "Impact Advisors",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 1
     },
     {
       "section": "competitor",
       "name": "Huron",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "itemCount": 6
     }
   ],
-  "finishedAt": "2026-12-08T15:16:23.894Z",
-  "failedCount": 66,
+  "finishedAt": "2026-12-09T17:30:56.786Z",
+  "failedCount": 2,
   "totalSources": 104,
-  "totalArticles": 465,
-  "date": "2026-12-08"
+  "totalArticles": 1434,
+  "date": "2026-12-09"
 }
