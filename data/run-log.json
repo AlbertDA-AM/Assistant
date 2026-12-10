@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-09T17:29:45.752Z",
+  "startedAt": "2026-12-10T19:02:21.103Z",
   "sources": [
     {
       "section": "it-services",
@@ -169,7 +169,7 @@
       "section": "healthcare",
       "name": "Google News: HealthLeaders",
       "status": "ok",
-      "itemCount": 19
+      "itemCount": 18
     },
     {
       "section": "healthcare",
@@ -252,8 +252,9 @@
     {
       "section": "life-sciences",
       "name": "arXiv q-bio",
-      "status": "ok",
-      "itemCount": 20
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 403"
     },
     {
       "section": "life-sciences",
@@ -271,7 +272,7 @@
       "section": "life-sciences",
       "name": "Google News: Clinical trial data modernization",
       "status": "ok",
-      "itemCount": 5
+      "itemCount": 3
     },
     {
       "section": "life-sciences",
@@ -331,7 +332,7 @@
       "section": "regulatory",
       "name": "Google News: HIPAA update",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 18
     },
     {
       "section": "regulatory",
@@ -379,7 +380,7 @@
       "section": "official-news",
       "name": "EU Commission Press Corner",
       "status": "ok",
-      "itemCount": 0
+      "itemCount": 1
     },
     {
       "section": "opportunity",
@@ -397,13 +398,13 @@
       "section": "opportunity",
       "name": "Google News: Hospital technology modernization",
       "status": "ok",
-      "itemCount": 6
+      "itemCount": 4
     },
     {
       "section": "opportunity",
       "name": "Google News: Life sciences data platform partnership",
       "status": "ok",
-      "itemCount": 11
+      "itemCount": 12
     },
     {
       "section": "opportunity",
@@ -421,7 +422,7 @@
       "section": "opportunity",
       "name": "Google News: Healthcare M&A technology integration",
       "status": "ok",
-      "itemCount": 10
+      "itemCount": 12
     },
     {
       "section": "opportunity",
@@ -450,8 +451,9 @@
     {
       "section": "research",
       "name": "arXiv q-bio (preprints)",
-      "status": "ok",
-      "itemCount": 20
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 403"
     },
     {
       "section": "research",
@@ -481,19 +483,19 @@
       "section": "research",
       "name": "Google News: BCG healthcare report",
       "status": "ok",
-      "itemCount": 14
+      "itemCount": 10
     },
     {
       "section": "research",
       "name": "Google News: Gartner healthcare IT",
       "status": "ok",
-      "itemCount": 15
+      "itemCount": 20
     },
     {
       "section": "competitor",
       "name": "DataArt",
       "status": "ok",
-      "itemCount": 2
+      "itemCount": 3
     },
     {
       "section": "competitor",
@@ -529,7 +531,7 @@
       "section": "competitor",
       "name": "Luxoft",
       "status": "ok",
-      "itemCount": 5
+      "itemCount": 10
     },
     {
       "section": "competitor",
@@ -577,13 +579,13 @@
       "section": "competitor",
       "name": "Thoughtworks",
       "status": "ok",
-      "itemCount": 7
+      "itemCount": 8
     },
     {
       "section": "competitor",
       "name": "HCLTech",
       "status": "ok",
-      "itemCount": 11
+      "itemCount": 12
     },
     {
       "section": "competitor",
@@ -601,19 +603,19 @@
       "section": "competitor",
       "name": "NTT DATA",
       "status": "ok",
-      "itemCount": 13
+      "itemCount": 14
     },
     {
       "section": "competitor",
       "name": "Chartis",
       "status": "ok",
-      "itemCount": 4
+      "itemCount": 1
     },
     {
       "section": "competitor",
       "name": "Nordic",
       "status": "ok",
-      "itemCount": 3
+      "itemCount": 1
     },
     {
       "section": "competitor",
@@ -625,12 +627,12 @@
       "section": "competitor",
       "name": "Huron",
       "status": "ok",
-      "itemCount": 6
+      "itemCount": 7
     }
   ],
-  "finishedAt": "2026-12-09T17:30:56.786Z",
-  "failedCount": 2,
+  "finishedAt": "2026-12-10T19:03:32.143Z",
+  "failedCount": 4,
   "totalSources": 104,
-  "totalArticles": 1434,
-  "date": "2026-12-09"
+  "totalArticles": 1401,
+  "date": "2026-12-10"
 }
