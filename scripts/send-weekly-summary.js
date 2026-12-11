@@ -80,7 +80,7 @@ async function callClaude(apiKey, userPrompt) {
     },
     body: JSON.stringify({
       model: ANTHROPIC_MODEL,
-      max_tokens: 2048,
+      max_tokens: 16000,
       system: SYSTEM_PROMPT,
       messages: [{ role: 'user', content: userPrompt }]
     })
@@ -88,6 +88,11 @@ async function callClaude(apiKey, userPrompt) {
   const body = await res.json();
   if (!res.ok) throw new Error(`Anthropic API error: ${body?.error?.message || res.status}`);
   const text = (body.content || []).map((b) => b.text || '').join('');
+  if (!text.trim()) {
+  throw new Error(
+    `Model did not return parseable JSON. stop_reason: ${body.stop_reason}, content block types: ${(body.content || []).map((b) => b.type).join(',') || 'none'}`
+  );
+}
   return extractJson(text);
 }
 
