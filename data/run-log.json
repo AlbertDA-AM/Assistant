@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-10T19:02:21.103Z",
+  "startedAt": "2026-12-11T20:16:59.309Z",
   "sources": [
     {
       "section": "it-services",
@@ -169,7 +169,7 @@
       "section": "healthcare",
       "name": "Google News: HealthLeaders",
       "status": "ok",
-      "itemCount": 18
+      "itemCount": 17
     },
     {
       "section": "healthcare",
@@ -193,7 +193,7 @@
       "section": "healthcare",
       "name": "Google News: Healthcare IT News",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 18
     },
     {
       "section": "healthcare",
@@ -284,7 +284,7 @@
       "section": "life-sciences",
       "name": "Google News: MassDevice",
       "status": "ok",
-      "itemCount": 15
+      "itemCount": 17
     },
     {
       "section": "life-sciences",
@@ -404,7 +404,7 @@
       "section": "opportunity",
       "name": "Google News: Life sciences data platform partnership",
       "status": "ok",
-      "itemCount": 12
+      "itemCount": 10
     },
     {
       "section": "opportunity",
@@ -422,7 +422,7 @@
       "section": "opportunity",
       "name": "Google News: Healthcare M&A technology integration",
       "status": "ok",
-      "itemCount": 12
+      "itemCount": 13
     },
     {
       "section": "opportunity",
@@ -459,7 +459,7 @@
       "section": "research",
       "name": "McKinsey Insights",
       "status": "ok",
-      "itemCount": 4
+      "itemCount": 5
     },
     {
       "section": "research",
@@ -477,13 +477,13 @@
       "section": "research",
       "name": "Google News: Deloitte Insights healthcare",
       "status": "ok",
-      "itemCount": 10
+      "itemCount": 9
     },
     {
       "section": "research",
       "name": "Google News: BCG healthcare report",
       "status": "ok",
-      "itemCount": 10
+      "itemCount": 8
     },
     {
       "section": "research",
@@ -495,7 +495,7 @@
       "section": "competitor",
       "name": "DataArt",
       "status": "ok",
-      "itemCount": 3
+      "itemCount": 4
     },
     {
       "section": "competitor",
@@ -531,7 +531,7 @@
       "section": "competitor",
       "name": "Luxoft",
       "status": "ok",
-      "itemCount": 10
+      "itemCount": 9
     },
     {
       "section": "competitor",
@@ -573,7 +573,7 @@
       "section": "competitor",
       "name": "Capgemini",
       "status": "ok",
-      "itemCount": 4
+      "itemCount": 5
     },
     {
       "section": "competitor",
@@ -585,13 +585,13 @@
       "section": "competitor",
       "name": "HCLTech",
       "status": "ok",
-      "itemCount": 12
+      "itemCount": 7
     },
     {
       "section": "competitor",
       "name": "Wipro",
       "status": "ok",
-      "itemCount": 14
+      "itemCount": 20
     },
     {
       "section": "competitor",
@@ -603,7 +603,7 @@
       "section": "competitor",
       "name": "NTT DATA",
       "status": "ok",
-      "itemCount": 14
+      "itemCount": 13
     },
     {
       "section": "competitor",
@@ -615,7 +615,7 @@
       "section": "competitor",
       "name": "Nordic",
       "status": "ok",
-      "itemCount": 1
+      "itemCount": 2
     },
     {
       "section": "competitor",
@@ -627,12 +627,12 @@
       "section": "competitor",
       "name": "Huron",
       "status": "ok",
-      "itemCount": 7
+      "itemCount": 5
     }
   ],
-  "finishedAt": "2026-12-10T19:03:32.143Z",
+  "finishedAt": "2026-12-11T20:18:11.467Z",
   "failedCount": 4,
   "totalSources": 104,
-  "totalArticles": 1401,
-  "date": "2026-12-10"
+  "totalArticles": 1395,
+  "date": "2026-12-11"
 }
