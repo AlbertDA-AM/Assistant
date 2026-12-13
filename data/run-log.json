@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-12T19:04:55.861Z",
+  "startedAt": "2026-12-13T18:37:36.877Z",
   "sources": [
     {
       "section": "it-services",
@@ -71,8 +71,9 @@
     {
       "section": "ai",
       "name": "arXiv cs.AI",
-      "status": "ok",
-      "itemCount": 0
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 403"
     },
     {
       "section": "ai",
@@ -170,7 +171,7 @@
       "section": "healthcare",
       "name": "Google News: HealthLeaders",
       "status": "ok",
-      "itemCount": 16
+      "itemCount": 15
     },
     {
       "section": "healthcare",
@@ -200,7 +201,7 @@
       "section": "healthcare",
       "name": "Google News: MobiHealthNews",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 19
     },
     {
       "section": "healthcare",
@@ -273,7 +274,7 @@
       "section": "life-sciences",
       "name": "Google News: Clinical trial data modernization",
       "status": "ok",
-      "itemCount": 1
+      "itemCount": 2
     },
     {
       "section": "life-sciences",
@@ -285,7 +286,7 @@
       "section": "life-sciences",
       "name": "Google News: MassDevice",
       "status": "ok",
-      "itemCount": 17
+      "itemCount": 15
     },
     {
       "section": "life-sciences",
@@ -333,7 +334,7 @@
       "section": "regulatory",
       "name": "Google News: HIPAA update",
       "status": "ok",
-      "itemCount": 16
+      "itemCount": 13
     },
     {
       "section": "regulatory",
@@ -399,13 +400,13 @@
       "section": "opportunity",
       "name": "Google News: Hospital technology modernization",
       "status": "ok",
-      "itemCount": 3
+      "itemCount": 2
     },
     {
       "section": "opportunity",
       "name": "Google News: Life sciences data platform partnership",
       "status": "ok",
-      "itemCount": 13
+      "itemCount": 8
     },
     {
       "section": "opportunity",
@@ -446,8 +447,9 @@
     {
       "section": "research",
       "name": "arXiv cs.AI (preprints)",
-      "status": "ok",
-      "itemCount": 0
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 403"
     },
     {
       "section": "research",
@@ -484,7 +486,7 @@
       "section": "research",
       "name": "Google News: BCG healthcare report",
       "status": "ok",
-      "itemCount": 7
+      "itemCount": 9
     },
     {
       "section": "research",
@@ -520,13 +522,13 @@
       "section": "competitor",
       "name": "SoftServe",
       "status": "ok",
-      "itemCount": 6
+      "itemCount": 5
     },
     {
       "section": "competitor",
       "name": "Grid Dynamics",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 17
     },
     {
       "section": "competitor",
@@ -538,7 +540,7 @@
       "section": "competitor",
       "name": "Intellias",
       "status": "ok",
-      "itemCount": 3
+      "itemCount": 2
     },
     {
       "section": "competitor",
@@ -580,7 +582,7 @@
       "section": "competitor",
       "name": "Thoughtworks",
       "status": "ok",
-      "itemCount": 7
+      "itemCount": 6
     },
     {
       "section": "competitor",
@@ -604,7 +606,7 @@
       "section": "competitor",
       "name": "NTT DATA",
       "status": "ok",
-      "itemCount": 12
+      "itemCount": 11
     },
     {
       "section": "competitor",
@@ -616,7 +618,7 @@
       "section": "competitor",
       "name": "Nordic",
       "status": "ok",
-      "itemCount": 3
+      "itemCount": 1
     },
     {
       "section": "competitor",
@@ -631,9 +633,9 @@
       "itemCount": 4
     }
   ],
-  "finishedAt": "2026-12-12T19:06:07.923Z",
-  "failedCount": 5,
+  "finishedAt": "2026-12-13T18:38:51.226Z",
+  "failedCount": 7,
   "totalSources": 104,
-  "totalArticles": 1330,
-  "date": "2026-12-12"
+  "totalArticles": 1317,
+  "date": "2026-12-13"
 }
