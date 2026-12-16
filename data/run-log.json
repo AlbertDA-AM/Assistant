@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-15T23:56:15.160Z",
+  "startedAt": "2026-12-16T14:58:02.724Z",
   "sources": [
     {
       "section": "it-services",
@@ -77,8 +77,9 @@
     {
       "section": "ai",
       "name": "arXiv cs.CL",
-      "status": "ok",
-      "itemCount": 0
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 403"
     },
     {
       "section": "ai",
@@ -133,7 +134,7 @@
       "section": "ai",
       "name": "Hacker News: Generative AI / agents discussion",
       "status": "ok",
-      "itemCount": 2
+      "itemCount": 10
     },
     {
       "section": "healthcare",
@@ -150,9 +151,8 @@
     {
       "section": "healthcare",
       "name": "Fierce Healthcare",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 403"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "section": "healthcare",
@@ -170,7 +170,7 @@
       "section": "healthcare",
       "name": "Google News: HealthLeaders",
       "status": "ok",
-      "itemCount": 13
+      "itemCount": 11
     },
     {
       "section": "healthcare",
@@ -194,7 +194,7 @@
       "section": "healthcare",
       "name": "Google News: Healthcare IT News",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 19
     },
     {
       "section": "healthcare",
@@ -223,9 +223,8 @@
     {
       "section": "life-sciences",
       "name": "FiercePharma",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 403"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "section": "life-sciences",
@@ -286,7 +285,7 @@
       "section": "life-sciences",
       "name": "Google News: MassDevice",
       "status": "ok",
-      "itemCount": 17
+      "itemCount": 16
     },
     {
       "section": "life-sciences",
@@ -334,7 +333,7 @@
       "section": "regulatory",
       "name": "Google News: HIPAA update",
       "status": "ok",
-      "itemCount": 14
+      "itemCount": 16
     },
     {
       "section": "regulatory",
@@ -382,7 +381,7 @@
       "section": "official-news",
       "name": "EU Commission Press Corner",
       "status": "ok",
-      "itemCount": 1
+      "itemCount": 2
     },
     {
       "section": "opportunity",
@@ -400,13 +399,13 @@
       "section": "opportunity",
       "name": "Google News: Hospital technology modernization",
       "status": "ok",
-      "itemCount": 2
+      "itemCount": 3
     },
     {
       "section": "opportunity",
       "name": "Google News: Life sciences data platform partnership",
       "status": "ok",
-      "itemCount": 11
+      "itemCount": 13
     },
     {
       "section": "opportunity",
@@ -424,7 +423,7 @@
       "section": "opportunity",
       "name": "Google News: Healthcare M&A technology integration",
       "status": "ok",
-      "itemCount": 11
+      "itemCount": 14
     },
     {
       "section": "opportunity",
@@ -485,13 +484,13 @@
       "section": "research",
       "name": "Google News: BCG healthcare report",
       "status": "ok",
-      "itemCount": 12
+      "itemCount": 11
     },
     {
       "section": "research",
       "name": "Google News: Gartner healthcare IT",
       "status": "ok",
-      "itemCount": 18
+      "itemCount": 17
     },
     {
       "section": "competitor",
@@ -515,7 +514,7 @@
       "section": "competitor",
       "name": "Endava",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 18
     },
     {
       "section": "competitor",
@@ -527,19 +526,19 @@
       "section": "competitor",
       "name": "Grid Dynamics",
       "status": "ok",
-      "itemCount": 16
+      "itemCount": 15
     },
     {
       "section": "competitor",
       "name": "Luxoft",
       "status": "ok",
-      "itemCount": 3
+      "itemCount": 4
     },
     {
       "section": "competitor",
       "name": "Intellias",
       "status": "ok",
-      "itemCount": 2
+      "itemCount": 4
     },
     {
       "section": "competitor",
@@ -581,13 +580,13 @@
       "section": "competitor",
       "name": "Thoughtworks",
       "status": "ok",
-      "itemCount": 11
+      "itemCount": 13
     },
     {
       "section": "competitor",
       "name": "HCLTech",
       "status": "ok",
-      "itemCount": 9
+      "itemCount": 13
     },
     {
       "section": "competitor",
@@ -605,7 +604,7 @@
       "section": "competitor",
       "name": "NTT DATA",
       "status": "ok",
-      "itemCount": 13
+      "itemCount": 14
     },
     {
       "section": "competitor",
@@ -632,9 +631,9 @@
       "itemCount": 4
     }
   ],
-  "finishedAt": "2026-12-15T23:57:23.220Z",
-  "failedCount": 6,
+  "finishedAt": "2026-12-16T14:59:21.583Z",
+  "failedCount": 5,
   "totalSources": 104,
-  "totalArticles": 1328,
-  "date": "2026-12-15"
+  "totalArticles": 1352,
+  "date": "2026-12-16"
 }
