@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-19T09:44:30.592Z",
+  "startedAt": "2026-12-20T09:48:53.230Z",
   "sources": [
     {
       "section": "it-services",
@@ -60,7 +60,7 @@
       "section": "it-services",
       "name": "Google News: Cloud modernization enterprise",
       "status": "ok",
-      "itemCount": 8
+      "itemCount": 6
     },
     {
       "section": "it-services",
@@ -151,9 +151,8 @@
     {
       "section": "healthcare",
       "name": "Fierce Healthcare",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 403"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "section": "healthcare",
@@ -224,9 +223,8 @@
     {
       "section": "life-sciences",
       "name": "FiercePharma",
-      "status": "fail",
-      "itemCount": 0,
-      "error": "HTTP 403"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "section": "life-sciences",
@@ -287,7 +285,7 @@
       "section": "life-sciences",
       "name": "Google News: MassDevice",
       "status": "ok",
-      "itemCount": 15
+      "itemCount": 13
     },
     {
       "section": "life-sciences",
@@ -383,7 +381,7 @@
       "section": "official-news",
       "name": "EU Commission Press Corner",
       "status": "ok",
-      "itemCount": 1
+      "itemCount": 0
     },
     {
       "section": "opportunity",
@@ -401,13 +399,13 @@
       "section": "opportunity",
       "name": "Google News: Hospital technology modernization",
       "status": "ok",
-      "itemCount": 5
+      "itemCount": 6
     },
     {
       "section": "opportunity",
       "name": "Google News: Life sciences data platform partnership",
       "status": "ok",
-      "itemCount": 14
+      "itemCount": 11
     },
     {
       "section": "opportunity",
@@ -425,7 +423,7 @@
       "section": "opportunity",
       "name": "Google News: Healthcare M&A technology integration",
       "status": "ok",
-      "itemCount": 13
+      "itemCount": 12
     },
     {
       "section": "opportunity",
@@ -480,19 +478,19 @@
       "section": "research",
       "name": "Google News: Deloitte Insights healthcare",
       "status": "ok",
-      "itemCount": 9
+      "itemCount": 10
     },
     {
       "section": "research",
       "name": "Google News: BCG healthcare report",
       "status": "ok",
-      "itemCount": 8
+      "itemCount": 9
     },
     {
       "section": "research",
       "name": "Google News: Gartner healthcare IT",
       "status": "ok",
-      "itemCount": 19
+      "itemCount": 18
     },
     {
       "section": "competitor",
@@ -516,25 +514,25 @@
       "section": "competitor",
       "name": "Endava",
       "status": "ok",
-      "itemCount": 14
+      "itemCount": 17
     },
     {
       "section": "competitor",
       "name": "SoftServe",
       "status": "ok",
-      "itemCount": 10
+      "itemCount": 9
     },
     {
       "section": "competitor",
       "name": "Grid Dynamics",
       "status": "ok",
-      "itemCount": 16
+      "itemCount": 17
     },
     {
       "section": "competitor",
       "name": "Luxoft",
       "status": "ok",
-      "itemCount": 5
+      "itemCount": 4
     },
     {
       "section": "competitor",
@@ -588,7 +586,7 @@
       "section": "competitor",
       "name": "HCLTech",
       "status": "ok",
-      "itemCount": 12
+      "itemCount": 9
     },
     {
       "section": "competitor",
@@ -606,25 +604,25 @@
       "section": "competitor",
       "name": "NTT DATA",
       "status": "ok",
-      "itemCount": 17
+      "itemCount": 16
     },
     {
       "section": "competitor",
       "name": "Chartis",
       "status": "ok",
-      "itemCount": 3
+      "itemCount": 2
     },
     {
       "section": "competitor",
       "name": "Nordic",
       "status": "ok",
-      "itemCount": 1
+      "itemCount": 0
     },
     {
       "section": "competitor",
       "name": "Impact Advisors",
       "status": "ok",
-      "itemCount": 0
+      "itemCount": 2
     },
     {
       "section": "competitor",
@@ -633,9 +631,9 @@
       "itemCount": 8
     }
   ],
-  "finishedAt": "2026-12-19T09:45:42.107Z",
-  "failedCount": 7,
+  "finishedAt": "2026-12-20T09:50:00.272Z",
+  "failedCount": 5,
   "totalSources": 104,
-  "totalArticles": 1309,
-  "date": "2026-12-19"
+  "totalArticles": 1324,
+  "date": "2026-12-20"
 }
