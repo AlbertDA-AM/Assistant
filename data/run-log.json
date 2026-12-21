@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-20T09:48:53.230Z",
+  "startedAt": "2026-12-21T11:20:26.800Z",
   "sources": [
     {
       "section": "it-services",
@@ -60,7 +60,7 @@
       "section": "it-services",
       "name": "Google News: Cloud modernization enterprise",
       "status": "ok",
-      "itemCount": 6
+      "itemCount": 8
     },
     {
       "section": "it-services",
@@ -72,7 +72,7 @@
       "section": "ai",
       "name": "arXiv cs.AI",
       "status": "ok",
-      "itemCount": 0
+      "itemCount": 20
     },
     {
       "section": "ai",
@@ -134,7 +134,7 @@
       "section": "ai",
       "name": "Hacker News: Generative AI / agents discussion",
       "status": "ok",
-      "itemCount": 10
+      "itemCount": 2
     },
     {
       "section": "healthcare",
@@ -170,7 +170,7 @@
       "section": "healthcare",
       "name": "Google News: HealthLeaders",
       "status": "ok",
-      "itemCount": 13
+      "itemCount": 14
     },
     {
       "section": "healthcare",
@@ -273,7 +273,7 @@
       "section": "life-sciences",
       "name": "Google News: Clinical trial data modernization",
       "status": "ok",
-      "itemCount": 5
+      "itemCount": 6
     },
     {
       "section": "life-sciences",
@@ -423,7 +423,7 @@
       "section": "opportunity",
       "name": "Google News: Healthcare M&A technology integration",
       "status": "ok",
-      "itemCount": 12
+      "itemCount": 11
     },
     {
       "section": "opportunity",
@@ -447,7 +447,7 @@
       "section": "research",
       "name": "arXiv cs.AI (preprints)",
       "status": "ok",
-      "itemCount": 0
+      "itemCount": 20
     },
     {
       "section": "research",
@@ -478,7 +478,7 @@
       "section": "research",
       "name": "Google News: Deloitte Insights healthcare",
       "status": "ok",
-      "itemCount": 10
+      "itemCount": 9
     },
     {
       "section": "research",
@@ -490,13 +490,13 @@
       "section": "research",
       "name": "Google News: Gartner healthcare IT",
       "status": "ok",
-      "itemCount": 18
+      "itemCount": 17
     },
     {
       "section": "competitor",
       "name": "DataArt",
       "status": "ok",
-      "itemCount": 2
+      "itemCount": 3
     },
     {
       "section": "competitor",
@@ -508,25 +508,25 @@
       "section": "competitor",
       "name": "Globant",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 19
     },
     {
       "section": "competitor",
       "name": "Endava",
       "status": "ok",
-      "itemCount": 17
+      "itemCount": 15
     },
     {
       "section": "competitor",
       "name": "SoftServe",
       "status": "ok",
-      "itemCount": 9
+      "itemCount": 7
     },
     {
       "section": "competitor",
       "name": "Grid Dynamics",
       "status": "ok",
-      "itemCount": 17
+      "itemCount": 15
     },
     {
       "section": "competitor",
@@ -538,7 +538,7 @@
       "section": "competitor",
       "name": "Intellias",
       "status": "ok",
-      "itemCount": 5
+      "itemCount": 4
     },
     {
       "section": "competitor",
@@ -580,13 +580,13 @@
       "section": "competitor",
       "name": "Thoughtworks",
       "status": "ok",
-      "itemCount": 11
+      "itemCount": 9
     },
     {
       "section": "competitor",
       "name": "HCLTech",
       "status": "ok",
-      "itemCount": 9
+      "itemCount": 7
     },
     {
       "section": "competitor",
@@ -604,13 +604,13 @@
       "section": "competitor",
       "name": "NTT DATA",
       "status": "ok",
-      "itemCount": 16
+      "itemCount": 18
     },
     {
       "section": "competitor",
       "name": "Chartis",
       "status": "ok",
-      "itemCount": 2
+      "itemCount": 1
     },
     {
       "section": "competitor",
@@ -631,9 +631,9 @@
       "itemCount": 8
     }
   ],
-  "finishedAt": "2026-12-20T09:50:00.272Z",
+  "finishedAt": "2026-12-21T11:21:53.074Z",
   "failedCount": 5,
   "totalSources": 104,
-  "totalArticles": 1324,
-  "date": "2026-12-20"
+  "totalArticles": 1353,
+  "date": "2026-12-21"
 }
