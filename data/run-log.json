@@ -1,11 +1,12 @@
 {
-  "startedAt": "2026-12-21T11:20:26.800Z",
+  "startedAt": "2026-12-22T10:54:21.623Z",
   "sources": [
     {
       "section": "it-services",
       "name": "TechCrunch",
-      "status": "ok",
-      "itemCount": 20
+      "status": "fail",
+      "itemCount": 0,
+      "error": "fetch failed"
     },
     {
       "section": "it-services",
@@ -60,7 +61,7 @@
       "section": "it-services",
       "name": "Google News: Cloud modernization enterprise",
       "status": "ok",
-      "itemCount": 8
+      "itemCount": 10
     },
     {
       "section": "it-services",
@@ -71,8 +72,9 @@
     {
       "section": "ai",
       "name": "arXiv cs.AI",
-      "status": "ok",
-      "itemCount": 20
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 403"
     },
     {
       "section": "ai",
@@ -151,8 +153,9 @@
     {
       "section": "healthcare",
       "name": "Fierce Healthcare",
-      "status": "ok",
-      "itemCount": 10
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 403"
     },
     {
       "section": "healthcare",
@@ -170,7 +173,7 @@
       "section": "healthcare",
       "name": "Google News: HealthLeaders",
       "status": "ok",
-      "itemCount": 14
+      "itemCount": 13
     },
     {
       "section": "healthcare",
@@ -223,8 +226,9 @@
     {
       "section": "life-sciences",
       "name": "FiercePharma",
-      "status": "ok",
-      "itemCount": 10
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 403"
     },
     {
       "section": "life-sciences",
@@ -273,7 +277,7 @@
       "section": "life-sciences",
       "name": "Google News: Clinical trial data modernization",
       "status": "ok",
-      "itemCount": 6
+      "itemCount": 7
     },
     {
       "section": "life-sciences",
@@ -381,7 +385,7 @@
       "section": "official-news",
       "name": "EU Commission Press Corner",
       "status": "ok",
-      "itemCount": 0
+      "itemCount": 1
     },
     {
       "section": "opportunity",
@@ -399,13 +403,13 @@
       "section": "opportunity",
       "name": "Google News: Hospital technology modernization",
       "status": "ok",
-      "itemCount": 6
+      "itemCount": 4
     },
     {
       "section": "opportunity",
       "name": "Google News: Life sciences data platform partnership",
       "status": "ok",
-      "itemCount": 11
+      "itemCount": 13
     },
     {
       "section": "opportunity",
@@ -423,7 +427,7 @@
       "section": "opportunity",
       "name": "Google News: Healthcare M&A technology integration",
       "status": "ok",
-      "itemCount": 11
+      "itemCount": 7
     },
     {
       "section": "opportunity",
@@ -434,8 +438,9 @@
     {
       "section": "opportunity",
       "name": "SEC EDGAR: Healthcare technology partnership filings",
-      "status": "ok",
-      "itemCount": 8
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 500"
     },
     {
       "section": "opportunity",
@@ -446,8 +451,9 @@
     {
       "section": "research",
       "name": "arXiv cs.AI (preprints)",
-      "status": "ok",
-      "itemCount": 20
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 403"
     },
     {
       "section": "research",
@@ -478,19 +484,19 @@
       "section": "research",
       "name": "Google News: Deloitte Insights healthcare",
       "status": "ok",
-      "itemCount": 9
+      "itemCount": 8
     },
     {
       "section": "research",
       "name": "Google News: BCG healthcare report",
       "status": "ok",
-      "itemCount": 9
+      "itemCount": 7
     },
     {
       "section": "research",
       "name": "Google News: Gartner healthcare IT",
       "status": "ok",
-      "itemCount": 17
+      "itemCount": 20
     },
     {
       "section": "competitor",
@@ -508,37 +514,37 @@
       "section": "competitor",
       "name": "Globant",
       "status": "ok",
-      "itemCount": 19
+      "itemCount": 20
     },
     {
       "section": "competitor",
       "name": "Endava",
       "status": "ok",
-      "itemCount": 15
+      "itemCount": 11
     },
     {
       "section": "competitor",
       "name": "SoftServe",
       "status": "ok",
-      "itemCount": 7
+      "itemCount": 6
     },
     {
       "section": "competitor",
       "name": "Grid Dynamics",
       "status": "ok",
-      "itemCount": 15
+      "itemCount": 14
     },
     {
       "section": "competitor",
       "name": "Luxoft",
       "status": "ok",
-      "itemCount": 4
+      "itemCount": 8
     },
     {
       "section": "competitor",
       "name": "Intellias",
       "status": "ok",
-      "itemCount": 4
+      "itemCount": 5
     },
     {
       "section": "competitor",
@@ -580,13 +586,13 @@
       "section": "competitor",
       "name": "Thoughtworks",
       "status": "ok",
-      "itemCount": 9
+      "itemCount": 11
     },
     {
       "section": "competitor",
       "name": "HCLTech",
       "status": "ok",
-      "itemCount": 7
+      "itemCount": 8
     },
     {
       "section": "competitor",
@@ -628,12 +634,12 @@
       "section": "competitor",
       "name": "Huron",
       "status": "ok",
-      "itemCount": 8
+      "itemCount": 5
     }
   ],
-  "finishedAt": "2026-12-21T11:21:53.074Z",
-  "failedCount": 5,
+  "finishedAt": "2026-12-22T10:55:34.898Z",
+  "failedCount": 11,
   "totalSources": 104,
-  "totalArticles": 1353,
-  "date": "2026-12-21"
+  "totalArticles": 1261,
+  "date": "2026-12-22"
 }
