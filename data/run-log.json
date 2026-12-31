@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-30T11:25:36.257Z",
+  "startedAt": "2026-12-31T11:44:07.701Z",
   "sources": [
     {
       "section": "it-services",
@@ -78,7 +78,7 @@
       "section": "ai",
       "name": "arXiv cs.CL",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 0
     },
     {
       "section": "ai",
@@ -133,7 +133,7 @@
       "section": "ai",
       "name": "Hacker News: Generative AI / agents discussion",
       "status": "ok",
-      "itemCount": 3
+      "itemCount": 10
     },
     {
       "section": "healthcare",
@@ -157,13 +157,13 @@
       "section": "healthcare",
       "name": "Google News: MedCity News",
       "status": "ok",
-      "itemCount": 15
+      "itemCount": 6
     },
     {
       "section": "healthcare",
       "name": "Google News: Modern Healthcare",
       "status": "ok",
-      "itemCount": 17
+      "itemCount": 15
     },
     {
       "section": "healthcare",
@@ -193,13 +193,13 @@
       "section": "healthcare",
       "name": "Google News: Healthcare IT News",
       "status": "ok",
-      "itemCount": 12
+      "itemCount": 17
     },
     {
       "section": "healthcare",
       "name": "Google News: MobiHealthNews",
       "status": "ok",
-      "itemCount": 18
+      "itemCount": 20
     },
     {
       "section": "healthcare",
@@ -241,7 +241,7 @@
       "section": "life-sciences",
       "name": "Google News: Clinical Trials Arena",
       "status": "ok",
-      "itemCount": 10
+      "itemCount": 11
     },
     {
       "section": "life-sciences",
@@ -265,7 +265,7 @@
       "section": "life-sciences",
       "name": "Google News: GenomeWeb",
       "status": "ok",
-      "itemCount": 14
+      "itemCount": 15
     },
     {
       "section": "life-sciences",
@@ -283,7 +283,7 @@
       "section": "life-sciences",
       "name": "Google News: MassDevice",
       "status": "ok",
-      "itemCount": 4
+      "itemCount": 3
     },
     {
       "section": "life-sciences",
@@ -331,19 +331,19 @@
       "section": "regulatory",
       "name": "Google News: HIPAA update",
       "status": "ok",
-      "itemCount": 9
+      "itemCount": 8
     },
     {
       "section": "regulatory",
       "name": "Google News: Federal Register healthcare rule",
       "status": "ok",
-      "itemCount": 20
+      "itemCount": 19
     },
     {
       "section": "regulatory",
       "name": "Google News: Medical device software FDA clearance",
       "status": "ok",
-      "itemCount": 18
+      "itemCount": 19
     },
     {
       "section": "regulatory",
@@ -403,13 +403,14 @@
       "section": "opportunity",
       "name": "Google News: Life sciences data platform partnership",
       "status": "ok",
-      "itemCount": 0
+      "itemCount": 2
     },
     {
       "section": "opportunity",
       "name": "Google News: Medical device software outsourcing",
-      "status": "ok",
-      "itemCount": 9
+      "status": "fail",
+      "itemCount": 0,
+      "error": "HTTP 429"
     },
     {
       "section": "opportunity",
@@ -475,37 +476,37 @@
       "section": "research",
       "name": "Google News: Deloitte Insights healthcare",
       "status": "ok",
-      "itemCount": 8
+      "itemCount": 5
     },
     {
       "section": "research",
       "name": "Google News: BCG healthcare report",
       "status": "ok",
-      "itemCount": 3
+      "itemCount": 2
     },
     {
       "section": "research",
       "name": "Google News: Gartner healthcare IT",
       "status": "ok",
-      "itemCount": 15
+      "itemCount": 16
     },
     {
       "section": "competitor",
       "name": "DataArt",
       "status": "ok",
-      "itemCount": 0
+      "itemCount": 2
     },
     {
       "section": "competitor",
       "name": "EPAM Systems",
       "status": "ok",
-      "itemCount": 9
+      "itemCount": 8
     },
     {
       "section": "competitor",
       "name": "Globant",
       "status": "ok",
-      "itemCount": 7
+      "itemCount": 6
     },
     {
       "section": "competitor",
@@ -517,7 +518,7 @@
       "section": "competitor",
       "name": "SoftServe",
       "status": "ok",
-      "itemCount": 5
+      "itemCount": 4
     },
     {
       "section": "competitor",
@@ -535,7 +536,7 @@
       "section": "competitor",
       "name": "Intellias",
       "status": "ok",
-      "itemCount": 0
+      "itemCount": 2
     },
     {
       "section": "competitor",
@@ -547,7 +548,7 @@
       "section": "competitor",
       "name": "Cognizant",
       "status": "ok",
-      "itemCount": 13
+      "itemCount": 11
     },
     {
       "section": "competitor",
@@ -571,13 +572,13 @@
       "section": "competitor",
       "name": "Capgemini",
       "status": "ok",
-      "itemCount": 6
+      "itemCount": 5
     },
     {
       "section": "competitor",
       "name": "Thoughtworks",
       "status": "ok",
-      "itemCount": 9
+      "itemCount": 7
     },
     {
       "section": "competitor",
@@ -601,7 +602,7 @@
       "section": "competitor",
       "name": "NTT DATA",
       "status": "ok",
-      "itemCount": 8
+      "itemCount": 7
     },
     {
       "section": "competitor",
@@ -628,9 +629,9 @@
       "itemCount": 4
     }
   ],
-  "finishedAt": "2026-12-30T11:26:39.306Z",
-  "failedCount": 2,
+  "finishedAt": "2026-12-31T11:45:17.655Z",
+  "failedCount": 3,
   "totalSources": 104,
-  "totalArticles": 1168,
-  "date": "2026-12-30"
+  "totalArticles": 1126,
+  "date": "2026-12-31"
 }
